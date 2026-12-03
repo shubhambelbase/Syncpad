@@ -12,6 +12,10 @@
     <meta property="og:description" content="Share text, code, and files up to 20MB in real time over WebRTC with zero database and zero sign-up.">
     <meta property="og:url" content="https://syncnotepad.netlify.app/">
 
+    <meta name="theme-color" content="#eef2f8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#060b16" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23004ce6'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='monospace' font-weight='700' font-size='14' fill='%23ffffff'%3ESP%3C/text%3E%3C/svg%3E">
+
     <!-- Prevent theme flash before first paint -->
     <script>
         (function () {
@@ -46,38 +50,38 @@
            ================================================================ */
         :root {
             color-scheme: light;
-            --bg-0: #f3f4f7;
+            --bg-0: #eef2f8;
             --bg-1: #ffffff;
-            --bg-2: #eaecf1;
-            --bg-3: #d6dae4;
-            --bg-4: #b9c0cf;
-            --text-0: #0c1221;
-            --text-1: #333c57;
-            --text-2: #515975;
-            --accent: #c8143c;
-            --accent-solid: #c8143c;
-            --accent-solid-hover: #a50f30;
-            --accent-dim: rgba(200, 20, 60, 0.09);
-            --accent-ring: rgba(200, 20, 60, 0.25);
+            --bg-2: #e4eaf4;
+            --bg-3: #cdd7e6;
+            --bg-4: #9fb0ca;
+            --text-0: #091326;
+            --text-1: #2a3954;
+            --text-2: #4b5b79;
+            --accent: #004ce6;
+            --accent-solid: #004ce6;
+            --accent-solid-hover: #0039b3;
+            --accent-dim: rgba(0, 76, 230, 0.09);
+            --accent-ring: rgba(0, 76, 230, 0.28);
             --green: #15803d;
             --red: #b91c1c;
             --amber: #b45309;
-            --border: rgba(12, 18, 33, 0.12);
-            --border-hover: rgba(12, 18, 33, 0.24);
-            --shadow-sm: 0 1px 2px rgba(12, 18, 33, 0.07);
-            --shadow-lg: 0 12px 36px rgba(12, 18, 33, 0.12);
+            --border: rgba(9, 19, 38, 0.12);
+            --border-hover: rgba(9, 19, 38, 0.24);
+            --shadow-sm: 0 1px 2px rgba(9, 19, 38, 0.08);
+            --shadow-lg: 0 14px 38px rgba(0, 44, 130, 0.12);
             --editor-bg: #ffffff;
-            --hero-bg: #f3f4f7;
-            --code-text: #1a1f36;
-            --code-comment: #57607e;
-            --code-keyword: #b80f46;
-            --code-string: #032f62;
-            --code-number: #0451a5;
-            --code-function: #6d28d9;
-            --code-punctuation: #333c57;
-            --code-property: #0451a5;
+            --hero-bg: #eef2f8;
+            --code-text: #0f1b33;
+            --code-comment: #51617e;
+            --code-keyword: #c41d4b;
+            --code-string: #03397a;
+            --code-number: #004ce6;
+            --code-function: #0a58ca;
+            --code-punctuation: #324361;
+            --code-property: #004ce6;
             --code-tag: #15803d;
-            --code-builtin: #8a5700;
+            --code-builtin: #9a5b00;
             --radius-sm: 6px;
             --radius-md: 10px;
             --radius-lg: 14px;
@@ -89,38 +93,38 @@
 
         html.dark {
             color-scheme: dark;
-            --bg-0: #0b0f1a;
-            --bg-1: #121826;
-            --bg-2: #1c2536;
-            --bg-3: #2e3b52;
-            --bg-4: #475569;
-            --text-0: #f1f5f9;
-            --text-1: #cbd5e1;
-            --text-2: #94a3b8;
-            --accent: #fb7185;
-            --accent-solid: #be123c;
-            --accent-solid-hover: #9f1239;
-            --accent-dim: rgba(251, 113, 133, 0.12);
-            --accent-ring: rgba(251, 113, 133, 0.35);
+            --bg-0: #060b16;
+            --bg-1: #0c1424;
+            --bg-2: #152138;
+            --bg-3: #243554;
+            --bg-4: #3a527a;
+            --text-0: #f3f7ff;
+            --text-1: #c8d6ec;
+            --text-2: #8fa3c4;
+            --accent: #4c8dff;
+            --accent-solid: #0f54e6;
+            --accent-solid-hover: #0a47cc;
+            --accent-dim: rgba(76, 141, 255, 0.13);
+            --accent-ring: rgba(76, 141, 255, 0.36);
             --green: #22c55e;
             --red: #f87171;
             --amber: #f59e0b;
-            --border: rgba(148, 163, 184, 0.14);
-            --border-hover: rgba(148, 163, 184, 0.28);
-            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-            --shadow-lg: 0 14px 40px rgba(0, 0, 0, 0.5);
-            --editor-bg: #0d1117;
-            --hero-bg: #0b0f1a;
-            --code-text: #c9d1d9;
-            --code-comment: #8b949e;
-            --code-keyword: #ff7b72;
-            --code-string: #a5d6ff;
-            --code-number: #79c0ff;
-            --code-function: #d2a8ff;
-            --code-punctuation: #8b949e;
-            --code-property: #79c0ff;
-            --code-tag: #7ee787;
-            --code-builtin: #ffa657;
+            --border: rgba(143, 163, 196, 0.16);
+            --border-hover: rgba(143, 163, 196, 0.30);
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 16px 44px rgba(0, 0, 0, 0.55);
+            --editor-bg: #080e1a;
+            --hero-bg: #060b16;
+            --code-text: #d6e2f5;
+            --code-comment: #8597b5;
+            --code-keyword: #ff7b8a;
+            --code-string: #93c5fd;
+            --code-number: #60a5fa;
+            --code-function: #38bdf8;
+            --code-punctuation: #8fa3c4;
+            --code-property: #60a5fa;
+            --code-tag: #4ade80;
+            --code-builtin: #fbbf24;
         }
 
         /* ================================================================
@@ -235,11 +239,11 @@
         .hero-features .pill {
             display: inline-flex; align-items: center; gap: 6px;
             padding: 6px 12px;
-            background: var(--bg-2);
+            background: var(--accent-dim);
             border: 1px solid var(--border);
             border-radius: var(--radius-sm);
             font-family: var(--font-mono);
-            font-size: 12px; font-weight: 500; color: var(--text-1);
+            font-size: 12px; font-weight: 500; color: var(--text-0);
         }
         .hero-features .pill i { font-size: 11px; color: var(--accent); }
 
@@ -252,7 +256,9 @@
         .form-card {
             width: 100%; max-width: 420px;
             padding: 34px; border-radius: var(--radius-lg);
-            background: var(--bg-1); border: 1px solid var(--border-hover);
+            background: var(--bg-1);
+            border: 1px solid var(--border-hover);
+            border-top: 3px solid var(--accent-solid);
             box-shadow: var(--shadow-lg);
         }
         .form-header {
